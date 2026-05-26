@@ -1,5 +1,7 @@
 # 青蛙吃苍蝇 — H5 + SpriteKit iOS
 
+![游戏效果图](FrogFlyGame/docs/game-preview.png)
+
 | 目录 | 说明 |
 |------|------|
 | [`index.html`](index.html) | 原版 H5（HTML/CSS/JS） |

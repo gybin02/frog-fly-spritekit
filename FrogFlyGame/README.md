@@ -1,5 +1,9 @@
 # 青蛙吃苍蝇 (SpriteKit)
 
+![游戏效果图](docs/game-preview.png)
+
+*展示图由 **`replicate-image`** CLI 生成（AI 概念图，非实机截图）。*
+
 基于同级目录 H5 原版（`../index.html` + `js/index.js`）用 Swift + SpriteKit 重写的 iOS 版本。
 
 ## 原项目说明
@@ -197,3 +201,24 @@ sources:
 | `export-png.mjs` | 位图导出与布局测量 |
 
 进度见 [`progress.md`](progress.md)，计划见 [`../docs/plans/2026-05-26-spritekit-frog-game.md`](../docs/plans/2026-05-26-spritekit-frog-game.md).
+
+---
+
+## AI 效果图（`replicate-image`）
+
+本仓库 README 展示图与后续 **AI 图片** 统一使用 CLI **`replicate-image`**（非 `replicate-cli`）：
+
+```bash
+export REPLICATE_API_TOKEN='r8_...'
+# 安装：在 screenshot_cli 仓库执行 pip install -e .
+
+./scripts/generate_readme_image.sh
+# 或手动：
+replicate-image "提示词" medium docs/game-preview.png --aspect-ratio 2:3
+```
+
+| 参数 | 说明 |
+|------|------|
+| `quality` | `low` / `medium`（默认脚本用 `medium`） |
+| `--aspect-ratio` | 竖屏游戏推荐 `2:3` |
+| 输出 | `docs/game-preview.png`（已纳入 Git，供 GitHub README 显示） |
