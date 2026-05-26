@@ -1,0 +1,469 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		073596C1D47C6DB06C91E7B5 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5774BFA514A027BE99CF68 /* GameScene.swift */; };
+		0BD47FC108BC6054FCED3CAC /* TongueNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25E1C912CBCD800DF5AA210E /* TongueNode.swift */; };
+		0D2C873BF150BF6ED17456F7 /* EnvironmentNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ACB46CDE67B57371D9BF939 /* EnvironmentNode.swift */; };
+		199133C5A972F7B45010FD2C /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF18B3511BD540E4E125CEE6 /* StorageService.swift */; };
+		388E3F4D713F3EF943BBE1FE /* FlyLaneNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65D28632EB4F9E19D7333CB /* FlyLaneNode.swift */; };
+		3FFD7BBDD847106FAF94C87C /* SettingsScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4504AE128DE9909DB24C33C0 /* SettingsScene.swift */; };
+		44030879F9E36CDF3EA66965 /* UIHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA43E968FF905BA12793A283 /* UIHelpers.swift */; };
+		4F20AFC56AB2C8674C617FF5 /* AssetScale.swift in Sources */ = {isa = PBXBuildFile; fileRef = F27D5059AD5439AC4095300A /* AssetScale.swift */; };
+		505CAFE0305EDFAE3F13F67B /* frog_light.png in Resources */ = {isa = PBXBuildFile; fileRef = 3BC0381DA0D060A1426FF3EB /* frog_light.png */; };
+		60A63382B9615F34E19B3CCC /* bg_dark.png in Resources */ = {isa = PBXBuildFile; fileRef = 485E4ECD179F4EC64B0014CA /* bg_dark.png */; };
+		62015081B116D6E3373CFF98 /* tongue_dark.png in Resources */ = {isa = PBXBuildFile; fileRef = 59BE56AFDCE39FD1D15E7AAC /* tongue_dark.png */; };
+		6C83AF0FD2F8A730A92F6F6B /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8F277BE7233D65DE1DCB79 /* GameViewController.swift */; };
+		6E613F8D635E2F80B2704806 /* FlyNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F0A8BDDF1E80F75ACB526B /* FlyNode.swift */; };
+		795C744646B8A3D5279E0428 /* AssetLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C995CBABE5223F6DD5CC63 /* AssetLayout.swift */; };
+		8662267A93265B2D66739B58 /* WinScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA35E02CEC735929B109C8A1 /* WinScene.swift */; };
+		8CA78F916C6C073746B1F97E /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C03F1847FE7D233CADDABD /* GameState.swift */; };
+		9B04A67AF772956D18113307 /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF928DDBD8F564F2AAAD04A /* AudioService.swift */; };
+		9BEFB23D88CB82C9BAEA1678 /* frog_dark.png in Resources */ = {isa = PBXBuildFile; fileRef = 3D671871F0886611ED37ADC3 /* frog_dark.png */; };
+		A1FA23F31CFFCE0D6DBCAF9A /* tongue_light.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A0AD9D591EEA37FFE2A5EAA /* tongue_light.png */; };
+		A29CD26495383C577F8422A0 /* pupil.png in Resources */ = {isa = PBXBuildFile; fileRef = BB212CE4DCB4653E9F5CDA9D /* pupil.png */; };
+		A4FE2E522651F9D08448CD07 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4B9C6A1FA7912976EC23E4C /* AppDelegate.swift */; };
+		AF9B7197E5FD0E7ECDBA5FA6 /* FrogNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF3F559FA01B8320023F131E /* FrogNode.swift */; };
+		C6EC32A31FCDC807A6A340C2 /* bg_light.png in Resources */ = {isa = PBXBuildFile; fileRef = 732C16D34B5D19DF2DEB48FE /* bg_light.png */; };
+		CBAE1B1E37201B4F6549DFC5 /* zzsc.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A4950BBCC5F9DE4A0E5ECD7C /* zzsc.mp3 */; };
+		CD64023604BBD301BD8E8564 /* MenuScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CB3FDE243112F90CCCAC694 /* MenuScene.swift */; };
+		CDA35DE61620AD34E0D02FBF /* ScenePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7756747284406E49548A5C77 /* ScenePresenter.swift */; };
+		D9342E1555BF1E6CFD232736 /* ScoreboardScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9248ACACE3687074706294D5 /* ScoreboardScene.swift */; };
+		E1853F4B9542CC0402F10F4D /* BundledTexture.swift in Sources */ = {isa = PBXBuildFile; fileRef = C351396666C4B892CFD58694 /* BundledTexture.swift */; };
+		E8C52CED0B739C9EB2E2D5A3 /* fly.png in Resources */ = {isa = PBXBuildFile; fileRef = 3790A05F1909161660146305 /* fly.png */; };
+		ED8B7A6C0D4B3AD2DE463BFA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F01362ED5CE4D52D03A4DBE8 /* Theme.swift */; };
+		F053BC8400DF0FA2FE87FFC2 /* PeepScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE13EBC9B84526C18D0C01F1 /* PeepScheduler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A0AD9D591EEA37FFE2A5EAA /* tongue_light.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tongue_light.png; sourceTree = "<group>"; };
+		0BF928DDBD8F564F2AAAD04A /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
+		1ACB46CDE67B57371D9BF939 /* EnvironmentNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentNode.swift; sourceTree = "<group>"; };
+		25E1C912CBCD800DF5AA210E /* TongueNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TongueNode.swift; sourceTree = "<group>"; };
+		3790A05F1909161660146305 /* fly.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fly.png; sourceTree = "<group>"; };
+		3BC0381DA0D060A1426FF3EB /* frog_light.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = frog_light.png; sourceTree = "<group>"; };
+		3D671871F0886611ED37ADC3 /* frog_dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = frog_dark.png; sourceTree = "<group>"; };
+		4504AE128DE9909DB24C33C0 /* SettingsScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScene.swift; sourceTree = "<group>"; };
+		46F0A8BDDF1E80F75ACB526B /* FlyNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlyNode.swift; sourceTree = "<group>"; };
+		485E4ECD179F4EC64B0014CA /* bg_dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bg_dark.png; sourceTree = "<group>"; };
+		4D5774BFA514A027BE99CF68 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		4D8F277BE7233D65DE1DCB79 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		59BE56AFDCE39FD1D15E7AAC /* tongue_dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tongue_dark.png; sourceTree = "<group>"; };
+		732C16D34B5D19DF2DEB48FE /* bg_light.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bg_light.png; sourceTree = "<group>"; };
+		7756747284406E49548A5C77 /* ScenePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScenePresenter.swift; sourceTree = "<group>"; };
+		8CB3FDE243112F90CCCAC694 /* MenuScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuScene.swift; sourceTree = "<group>"; };
+		8F02A7FC126279C8BD802C93 /* FrogFlyGame.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FrogFlyGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9248ACACE3687074706294D5 /* ScoreboardScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreboardScene.swift; sourceTree = "<group>"; };
+		A4950BBCC5F9DE4A0E5ECD7C /* zzsc.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = zzsc.mp3; sourceTree = "<group>"; };
+		AA35E02CEC735929B109C8A1 /* WinScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WinScene.swift; sourceTree = "<group>"; };
+		B4B9C6A1FA7912976EC23E4C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BA43E968FF905BA12793A283 /* UIHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIHelpers.swift; sourceTree = "<group>"; };
+		BB212CE4DCB4653E9F5CDA9D /* pupil.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pupil.png; sourceTree = "<group>"; };
+		C0C995CBABE5223F6DD5CC63 /* AssetLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLayout.swift; sourceTree = "<group>"; };
+		C351396666C4B892CFD58694 /* BundledTexture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BundledTexture.swift; sourceTree = "<group>"; };
+		CF3F559FA01B8320023F131E /* FrogNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrogNode.swift; sourceTree = "<group>"; };
+		DF18B3511BD540E4E125CEE6 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		EE13EBC9B84526C18D0C01F1 /* PeepScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeepScheduler.swift; sourceTree = "<group>"; };
+		F01362ED5CE4D52D03A4DBE8 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F0C03F1847FE7D233CADDABD /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		F27D5059AD5439AC4095300A /* AssetScale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetScale.swift; sourceTree = "<group>"; };
+		F65D28632EB4F9E19D7333CB /* FlyLaneNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlyLaneNode.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3481E73C9E3234581BCCB17F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0BF928DDBD8F564F2AAAD04A /* AudioService.swift */,
+				DF18B3511BD540E4E125CEE6 /* StorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		5F5EA0DCFBA8C22DF4C2AD31 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				485E4ECD179F4EC64B0014CA /* bg_dark.png */,
+				732C16D34B5D19DF2DEB48FE /* bg_light.png */,
+				3790A05F1909161660146305 /* fly.png */,
+				3D671871F0886611ED37ADC3 /* frog_dark.png */,
+				3BC0381DA0D060A1426FF3EB /* frog_light.png */,
+				BB212CE4DCB4653E9F5CDA9D /* pupil.png */,
+				59BE56AFDCE39FD1D15E7AAC /* tongue_dark.png */,
+				0A0AD9D591EEA37FFE2A5EAA /* tongue_light.png */,
+				A4950BBCC5F9DE4A0E5ECD7C /* zzsc.mp3 */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		709EF92FC7468A9E39258B9D /* Systems */ = {
+			isa = PBXGroup;
+			children = (
+				F0C03F1847FE7D233CADDABD /* GameState.swift */,
+				EE13EBC9B84526C18D0C01F1 /* PeepScheduler.swift */,
+			);
+			path = Systems;
+			sourceTree = "<group>";
+		};
+		B65F413E09D945B3BDDB529D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F02A7FC126279C8BD802C93 /* FrogFlyGame.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C0FF8FA4BEFF119D329D08E9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B4B9C6A1FA7912976EC23E4C /* AppDelegate.swift */,
+				4D8F277BE7233D65DE1DCB79 /* GameViewController.swift */,
+				7756747284406E49548A5C77 /* ScenePresenter.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E31A0A0C291B1FA095EB80EB /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				4D5774BFA514A027BE99CF68 /* GameScene.swift */,
+				8CB3FDE243112F90CCCAC694 /* MenuScene.swift */,
+				9248ACACE3687074706294D5 /* ScoreboardScene.swift */,
+				4504AE128DE9909DB24C33C0 /* SettingsScene.swift */,
+				BA43E968FF905BA12793A283 /* UIHelpers.swift */,
+				AA35E02CEC735929B109C8A1 /* WinScene.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		E39E29BD4FC2B9CF97BA8CEF = {
+			isa = PBXGroup;
+			children = (
+				5F5EA0DCFBA8C22DF4C2AD31 /* Resources */,
+				F26BF0D6B16E4AF78831F8EE /* Sources */,
+				B65F413E09D945B3BDDB529D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E7484C0642E09F937786F39F /* Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				1ACB46CDE67B57371D9BF939 /* EnvironmentNode.swift */,
+				F65D28632EB4F9E19D7333CB /* FlyLaneNode.swift */,
+				46F0A8BDDF1E80F75ACB526B /* FlyNode.swift */,
+				CF3F559FA01B8320023F131E /* FrogNode.swift */,
+				25E1C912CBCD800DF5AA210E /* TongueNode.swift */,
+			);
+			path = Nodes;
+			sourceTree = "<group>";
+		};
+		F26BF0D6B16E4AF78831F8EE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C0FF8FA4BEFF119D329D08E9 /* App */,
+				E7484C0642E09F937786F39F /* Nodes */,
+				E31A0A0C291B1FA095EB80EB /* Scenes */,
+				3481E73C9E3234581BCCB17F /* Services */,
+				709EF92FC7468A9E39258B9D /* Systems */,
+				F6F33E92C3A6209B614CB6DE /* Theme */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		F6F33E92C3A6209B614CB6DE /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				C0C995CBABE5223F6DD5CC63 /* AssetLayout.swift */,
+				F27D5059AD5439AC4095300A /* AssetScale.swift */,
+				C351396666C4B892CFD58694 /* BundledTexture.swift */,
+				F01362ED5CE4D52D03A4DBE8 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1513752D79A1D4C0999F2A9 /* FrogFlyGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3759403E1421D6DEEF38381C /* Build configuration list for PBXNativeTarget "FrogFlyGame" */;
+			buildPhases = (
+				A3320075505A53A66D06461F /* Sources */,
+				3C79434D7EF7C1E85C88DCA7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FrogFlyGame;
+			productName = FrogFlyGame;
+			productReference = 8F02A7FC126279C8BD802C93 /* FrogFlyGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		921963B3BE80E69F6C2E86D2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = D5B2A78802EA037F61FE64F4 /* Build configuration list for PBXProject "FrogFlyGame" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E39E29BD4FC2B9CF97BA8CEF;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1513752D79A1D4C0999F2A9 /* FrogFlyGame */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3C79434D7EF7C1E85C88DCA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60A63382B9615F34E19B3CCC /* bg_dark.png in Resources */,
+				C6EC32A31FCDC807A6A340C2 /* bg_light.png in Resources */,
+				E8C52CED0B739C9EB2E2D5A3 /* fly.png in Resources */,
+				9BEFB23D88CB82C9BAEA1678 /* frog_dark.png in Resources */,
+				505CAFE0305EDFAE3F13F67B /* frog_light.png in Resources */,
+				A29CD26495383C577F8422A0 /* pupil.png in Resources */,
+				62015081B116D6E3373CFF98 /* tongue_dark.png in Resources */,
+				A1FA23F31CFFCE0D6DBCAF9A /* tongue_light.png in Resources */,
+				CBAE1B1E37201B4F6549DFC5 /* zzsc.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A3320075505A53A66D06461F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4FE2E522651F9D08448CD07 /* AppDelegate.swift in Sources */,
+				795C744646B8A3D5279E0428 /* AssetLayout.swift in Sources */,
+				4F20AFC56AB2C8674C617FF5 /* AssetScale.swift in Sources */,
+				9B04A67AF772956D18113307 /* AudioService.swift in Sources */,
+				E1853F4B9542CC0402F10F4D /* BundledTexture.swift in Sources */,
+				0D2C873BF150BF6ED17456F7 /* EnvironmentNode.swift in Sources */,
+				388E3F4D713F3EF943BBE1FE /* FlyLaneNode.swift in Sources */,
+				6E613F8D635E2F80B2704806 /* FlyNode.swift in Sources */,
+				AF9B7197E5FD0E7ECDBA5FA6 /* FrogNode.swift in Sources */,
+				073596C1D47C6DB06C91E7B5 /* GameScene.swift in Sources */,
+				8CA78F916C6C073746B1F97E /* GameState.swift in Sources */,
+				6C83AF0FD2F8A730A92F6F6B /* GameViewController.swift in Sources */,
+				CD64023604BBD301BD8E8564 /* MenuScene.swift in Sources */,
+				F053BC8400DF0FA2FE87FFC2 /* PeepScheduler.swift in Sources */,
+				CDA35DE61620AD34E0D02FBF /* ScenePresenter.swift in Sources */,
+				D9342E1555BF1E6CFD232736 /* ScoreboardScene.swift in Sources */,
+				3FFD7BBDD847106FAF94C87C /* SettingsScene.swift in Sources */,
+				199133C5A972F7B45010FD2C /* StorageService.swift in Sources */,
+				ED8B7A6C0D4B3AD2DE463BFA /* Theme.swift in Sources */,
+				0BD47FC108BC6054FCED3CAC /* TongueNode.swift in Sources */,
+				44030879F9E36CDF3EA66965 /* UIHelpers.swift in Sources */,
+				8662267A93265B2D66739B58 /* WinScene.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		23679E2F120335DCD0AA8FFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		385B006C2548A025B76C83D3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yxmb.frogfly;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D6DE9DC9666AB679C14F3F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		4199ED8E1192D897E75D5B22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yxmb.frogfly;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3759403E1421D6DEEF38381C /* Build configuration list for PBXNativeTarget "FrogFlyGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				385B006C2548A025B76C83D3 /* Debug */,
+				4199ED8E1192D897E75D5B22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5B2A78802EA037F61FE64F4 /* Build configuration list for PBXProject "FrogFlyGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D6DE9DC9666AB679C14F3F9 /* Debug */,
+				23679E2F120335DCD0AA8FFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 921963B3BE80E69F6C2E86D2 /* Project object */;
+}

@@ -1,0 +1,41 @@
+name: FrogFlyGame
+options:
+  bundleIdPrefix: com.yxmb
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+targets:
+  FrogFlyGame:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/zzsc.mp3
+        buildPhase: resources
+      - path: Resources/bg_light.png
+        buildPhase: resources
+      - path: Resources/bg_dark.png
+        buildPhase: resources
+      - path: Resources/frog_light.png
+        buildPhase: resources
+      - path: Resources/frog_dark.png
+        buildPhase: resources
+      - path: Resources/tongue_light.png
+        buildPhase: resources
+      - path: Resources/tongue_dark.png
+        buildPhase: resources
+      - path: Resources/fly.png
+        buildPhase: resources
+      - path: Resources/pupil.png
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yxmb.frogfly
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_UIStatusBarHidden: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true

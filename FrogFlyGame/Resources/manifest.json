@@ -1,0 +1,22 @@
+{
+  "pixelScale": 3,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "fontSizePx": 21.1,
+  "layout": {
+    "frogWidth": 125.421875,
+    "frogHeight": 187.140625,
+    "leftEye": {
+      "x": -38.875,
+      "y": 163.3046875
+    },
+    "rightEye": {
+      "x": 38.875,
+      "y": 163.3046875
+    },
+    "eyeRadius": 22.8359375,
+    "pupilRadius": 4.21875
+  }
+}
